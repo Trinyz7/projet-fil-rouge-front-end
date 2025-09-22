@@ -1,0 +1,272 @@
+<!-- ===== streamflix/index.html ===== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StreamFlix — Accueil</title>
+  <meta name="description" content="Regardez des films et séries sur StreamFlix. Découvrez les tendances, les nouveautés et nos recommandations.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Aller au contenu</a>
+
+  <header>
+    <div class="brand">
+      <a href="index.html" aria-label="StreamFlix, retour à l'accueil">
+        <img src="images/logo.png" alt="StreamFlix">
+      </a>
+    </div>
+
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="#films">Films</a></li>
+        <li><a href="#series">Séries</a></li>
+        <li><a href="#ma-liste">Ma Liste</a></li>
+      </ul>
+    </nav>
+
+    <form role="search" aria-label="Recherche de contenus" action="/recherche" method="get">
+      <label for="search">Rechercher</label>
+      <input type="search" id="search" name="q" placeholder="Titre, genre…" autocomplete="off">
+      <button type="submit">Rechercher</button>
+    </form>
+
+    <nav aria-label="Menu utilisateur">
+      <details>
+        <summary>Profil</summary>
+        <ul>
+          <li><a href="/profil">Mon compte</a></li>
+          <li><a href="/inscription">S'inscrire</a></li>
+          <li><a href="/connexion">Se connecter</a></li>
+        </ul>
+      </details>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section aria-labelledby="hero-title">
+      <figure>
+        <img src="images/films/inception.webp" alt="Affiche d'Inception, une ville se replie sur elle-même derrière la silhouette d'un homme.">
+      </figure>
+      <article>
+        <h1 id="hero-title">Inception</h1>
+        <p>Un voleur qui s'infiltre dans les rêves des autres pour voler leurs secrets découvre qu'il doit réaliser l'impossible : planter une idée plutôt que de la voler.</p>
+        <p>
+          <time datetime="2010">2010</time>
+          • <time datetime="PT2H28M">2h28</time>
+          • <span aria-label="Note 4,5 sur 5">4.5/5</span>
+          • <span>Sci‑Fi, Thriller</span>
+        </p>
+        <p>
+          <a href="#lecture-inception" id="lecture-inception">Lecture</a>
+          <a href="#infos-inception" id="infos-inception">Plus d'infos</a>
+          <button type="button" class="add-list" aria-pressed="false" aria-label="Ajouter Inception à ma liste">+ Ma Liste</button>
+        </p>
+      </article>
+    </section>
+
+
+    <section id="films" aria-labelledby="trend-title">
+      <header>
+        <h2 id="trend-title">Tendances actuelles</h2>
+        <a href="#" aria-label="Voir tous les films en tendance">Voir tout</a>
+      </header>
+      <ul>
+        <li>
+          <article aria-labelledby="dark-knight-title">
+            <a href="#">
+              <img src="images/films/darknight.webp" alt="Affiche de The Dark Knight, Batman devant un immeuble en feu formant le symbole du bat.">
+            </a>
+            <h3 id="dark-knight-title">The Dark Knight</h3>
+            <p>
+              <time datetime="2008">2008</time>
+              • <time datetime="PT2H32M">2h32</time>
+              • <span aria-label="Note 4,8 sur 5">4.8/5</span>
+              • Action, Crime, Drama
+            </p>
+          </article>
+        </li>
+        <li>
+          <article aria-labelledby="interstellar-title">
+            <a href="#">
+              <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche d'Interstellar, astronaute marchant sur une planète glacée avec un vaisseau derrière.">
+            </a>
+            <h3 id="interstellar-title">Interstellar</h3>
+            <p>
+              <time datetime="2014">2014</time>
+              • <time datetime="PT2H49M">2h49</time>
+              • <span aria-label="Note 4,7 sur 5">4.7/5</span>
+              • Sci‑Fi, Drama
+            </p>
+          </article>
+        </li>
+        <li>
+          <article aria-labelledby="pulp-fiction-title">
+            <a href="#">
+              <img src="images/films/pulp_fiction.jpg" alt="Affiche de Pulp Fiction, Uma Thurman allongée avec un pistolet et des magazines pulp.">
+            </a>
+            <h3 id="pulp-fiction-title">Pulp Fiction</h3>
+            <p>
+              <time datetime="1994">1994</time>
+              • <time datetime="PT2H34M">2h34</time>
+              • <span aria-label="Note 4,6 sur 5">4.6/5</span>
+              • Crime, Drama
+            </p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="reco-title">
+      <header>
+        <h2 id="reco-title">Recommandés pour vous</h2>
+        <a href="#" aria-label="Voir toutes les recommandations">Voir tout</a>
+      </header>
+      <ul>
+        <li>
+          <article aria-labelledby="inception-title">
+            <a href="#">
+              <img src="images/films/inception.webp" alt="Affiche d'Inception, groupe de personnes dans une rue inondée, teinte bleutée.">
+            </a>
+            <h3 id="inception-title">Inception</h3>
+            <p>
+              <time datetime="2010">2010</time>
+              • <time datetime="PT2H28M">2h28</time>
+              • <span aria-label="Note 4,5 sur 5">4.5/5</span>
+              • Sci‑Fi, Thriller
+            </p>
+          </article>
+        </li>
+        <li>
+          <article aria-labelledby="matrix-title">
+            <a href="#">
+              <img src="images/films/matrix.jpeg" alt="Affiche de The Matrix, Néo en manteau noir, code vert en arrière-plan.">
+            </a>
+            <h3 id="matrix-title">The Matrix</h3>
+            <p>
+              <time datetime="1999">1999</time>
+              • <time datetime="PT2H16M">2h16</time>
+              • <span aria-label="Note 4,5 sur 5">4.5/5</span>
+              • Action, Sci‑Fi
+            </p>
+          </article>
+        </li>
+        <li>
+          <article aria-labelledby="forrest-gump-title">
+            <a href="#">
+              <img src="images/films/forrest_gump.jpg" alt="Affiche de Forrest Gump, homme assis sur un banc avec une valise blanche.">
+            </a>
+            <h3 id="forrest-gump-title">Forrest Gump</h3>
+            <p>
+              <time datetime="1994">1994</time>
+              • <time datetime="PT2H22M">2h22</time>
+              • <span aria-label="Note 4,4 sur 5">4.4/5</span>
+              • Drama, Romance
+            </p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="new-title">
+      <header>
+        <h2 id="new-title">Nouveautés</h2>
+        <a href="#" aria-label="Voir toutes les nouveautés">Voir tout</a>
+      </header>
+      <ul>
+        <li>
+          <article aria-labelledby="new-interstellar-title">
+            <a href="#">
+              <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche d'Interstellar, astronaute sur une planète glacée.">
+            </a>
+            <h3 id="new-interstellar-title">Interstellar</h3>
+            <p>
+              <time datetime="2014">2014</time>
+              • <time datetime="PT2H49M">2h49</time>
+              • <span aria-label="Note 4,7 sur 5">4.7/5</span>
+              • Sci‑Fi, Drama
+            </p>
+          </article>
+        </li>
+        <li>
+          <article aria-labelledby="new-dark-knight-title">
+            <a href="#">
+              <img src="images/films/darknight.webp" alt="Affiche de The Dark Knight, Batman devant un immeuble en feu.">
+            </a>
+            <h3 id="new-dark-knight-title">The Dark Knight</h3>
+            <p>
+              <time datetime="2008">2008</time>
+              • <time datetime="PT2H32M">2h32</time>
+              • <span aria-label="Note 4,8 sur 5">4.8/5</span>
+              • Action, Crime, Drama
+            </p>
+          </article>
+        </li>
+        <li>
+          <article aria-labelledby="new-inception-title">
+            <a href="#">
+              <img src="images/films/inception.webp" alt="Affiche d'Inception avec la ville qui se plie.">
+            </a>
+            <h3 id="new-inception-title">Inception</h3>
+            <p>
+              <time datetime="2010">2010</time>
+              • <time datetime="PT2H28M">2h28</time>
+              • <span aria-label="Note 4,5 sur 5">4.5/5</span>
+              • Sci‑Fi, Thriller
+            </p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+
+    <section aria-labelledby="signup-title" id="inscription">
+      <h2 id="signup-title">Inscription</h2>
+      <form action="/inscription" method="post" aria-describedby="signup-help">
+        <p id="signup-help">Créez un compte pour personnaliser vos recommandations.</p>
+        <div>
+          <label for="signup-email">Email</label>
+          <input type="email" id="signup-email" name="email" placeholder="vous@exemple.com" required>
+        </div>
+        <div>
+          <label for="signup-username">Nom d'utilisateur</label>
+          <input type="text" id="signup-username" name="username" minlength="3" maxlength="20" required>
+        </div>
+        <div>
+          <label for="signup-password">Mot de passe</label>
+          <input type="password" id="signup-password" name="password" minlength="8" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)" title="8 caractères minimum avec majuscule, minuscule et chiffre" required>
+        </div>
+        <div>
+          <label><input type="checkbox" name="tos" required> J'accepte les conditions d'utilisation</label>
+        </div>
+        <button type="submit">Créer mon compte</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Liens utiles">
+      <ul>
+        <li><a href="#">Aide</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Mentions légales</a></li>
+        <li><a href="#">Conditions d'utilisation</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Réseaux sociaux">
+      <ul>
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="X/Twitter">X/Twitter</a></li>
+        <li><a href="#" aria-label="YouTube">YouTube</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2025 StreamFlix</small></p>
+  </footer>
+</body>
+</html>
+
+

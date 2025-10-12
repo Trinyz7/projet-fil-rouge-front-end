@@ -1,0 +1,73 @@
+// Section Hero
+.hero-section {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.7), $bg-dark);
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  padding: $spacing-xl 0;
+  
+  .container {
+    position: relative;
+    z-index: 1;
+  }
+  
+  h1 {
+    color: $text-light;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: $spacing-lg;
+  }
+  
+  .lead {
+    color: lighten($text-muted, 10%);
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: $spacing-lg;
+  }
+  
+  .badge {
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: $spacing-sm;
+  }
+  
+  .btn {
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+    border-radius: 4px;
+    
+    &.btn-danger {
+      background-color: $primary-red;
+      border: none;
+      
+      &:hover {
+        background-color: darken($primary-red, 8%);
+        transform: scale(1.05);
+        box-shadow: 0 8px 16px rgba($primary-red, 0.4);
+      }
+    }
+    
+    &.btn-outline-light {
+      border: 2px solid $text-light;
+      
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.15);
+        transform: scale(1.05);
+      }
+    }
+  }
+  
+  img {
+    border-radius: 8px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+    transition: transform 0.4s ease-in-out;
+    
+    &:hover {
+      transform: scale(1.03);
+    }
+  }
+}

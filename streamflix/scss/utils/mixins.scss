@@ -1,0 +1,21 @@
+// Mixin pour les transitions
+@mixin transition($property: all, $duration: 0.3s) {
+  transition: $property $duration ease-in-out;
+}
+
+// Mixin hover avec scale
+@mixin hover-scale($scale: 1.05) {
+  @include transition(transform);
+  cursor: pointer;
+  
+  &:hover {
+    transform: scale($scale);
+  }
+}
+
+// Mixin responsive
+@mixin responsive($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}

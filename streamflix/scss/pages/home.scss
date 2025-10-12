@@ -1,0 +1,67 @@
+// Styles spécifiques page d'accueil
+#inscription {
+  background: linear-gradient(135deg, $primary-dark 0%, darken($primary-dark, 5%) 100%);
+  padding: $spacing-xl 0;
+  
+  h2 {
+    color: $text-light;
+    text-align: center;
+    margin-bottom: $spacing-lg;
+  }
+  
+  form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: lighten($primary-dark, 5%);
+    padding: $spacing-xl;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  }
+  
+  label {
+    color: $text-light;
+    font-weight: 500;
+    margin-bottom: $spacing-sm;
+    display: block;
+  }
+  
+  input[type="email"],
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: $spacing-md;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    color: $text-light;
+    font-size: 1rem;
+    
+    &:focus {
+      outline: none;
+      border-color: $primary-red;
+      box-shadow: 0 0 0 3px rgba($primary-red, 0.2);
+    }
+    
+    &::placeholder {
+      color: $text-muted;
+    }
+  }
+  
+  button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: $primary-red;
+    color: $text-light;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: all 0.3s ease-in-out;
+    
+    &:hover {
+      background-color: darken($primary-red, 8%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba($primary-red, 0.4);
+    }
+  }
+}

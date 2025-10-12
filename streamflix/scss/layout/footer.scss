@@ -1,0 +1,31 @@
+// Footer
+footer {
+  background-color: darken($primary-dark, 5%);
+  padding: $spacing-xl 0 $spacing-md;
+  border-top: 1px solid $secondary-gray;
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: $spacing-md;
+    margin-bottom: $spacing-lg;
+    
+    li a {
+      color: $text-muted;
+      transition: color 0.3s ease-in-out;
+      
+      &:hover {
+        color: $text-light;
+      }
+    }
+  }
+  
+  p {
+    text-align: center;
+    color: $text-muted;
+    margin: 0;
+  }
+}

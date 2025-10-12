@@ -1,0 +1,99 @@
+// Styles pour les fonctionnalités JavaScript
+
+/* Films vus */
+.watched {
+  opacity: 0.6;
+  position: relative;
+  filter: grayscale(50%);
+  
+  &::after {
+    content: "✓ Vu";
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #28a745;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.5);
+    z-index: 10;
+  }
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  animation: fadeIn 0.3s ease;
+  
+  .modal-content {
+    background-color: $primary-dark;
+    margin: 5% auto;
+    padding: $spacing-xl;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+    color: $text-light;
+    position: relative;
+    animation: slideDown 0.3s ease;
+  }
+  
+  .close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 36px;
+    font-weight: 300;
+    cursor: pointer;
+    color: $text-muted;
+    transition: color 0.3s ease;
+    
+    &:hover {
+      color: $primary-red;
+    }
+  }
+  
+  #modal-body {
+    img {
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+    
+    h2 {
+      color: $text-light;
+      margin-top: $spacing-md;
+    }
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Message aucun résultat */
+.no-results-message {
+  padding: $spacing-xl;
+  font-size: 1.2rem;
+  color: $text-muted;
+}

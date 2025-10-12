@@ -1,0 +1,77 @@
+// Cartes de films
+.movie-section {
+  background-color: $bg-dark;
+  padding: $spacing-xl 0;
+}
+
+.section-title {
+  color: $text-light;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: $spacing-lg;
+}
+
+.btn-link {
+  color: $text-muted;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease-in-out;
+  
+  &:hover {
+    color: $text-light;
+  }
+}
+
+.movie-card {
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: lighten($primary-dark, 3%);
+  transition: all 0.3s ease-in-out;
+  
+  &:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 32px rgba($primary-red, 0.4);
+  }
+  
+  .card-img-top {
+    height: 400px;
+    object-fit: cover;
+    transition: all 0.4s ease-in-out;
+  }
+  
+  a {
+    text-decoration: none;
+    display: block;
+    
+    &:hover .card-img-top {
+      filter: brightness(1.2);
+      transform: scale(1.05);
+    }
+  }
+  
+  .card-body {
+    background-color: lighten($primary-dark, 5%);
+    padding: $spacing-md;
+  }
+  
+  .card-title {
+    color: $text-light;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: $spacing-md;
+  }
+  
+  .badge {
+    font-size: 0.75rem;
+    padding: 6px 10px;
+    margin-right: 6px;
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  
+  .card-text {
+    color: $text-muted;
+    margin: 0;
+  }
+}
